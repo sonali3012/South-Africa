@@ -1,0 +1,181 @@
+/* Reset default styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ---- PAGE LAYOUT FIX ---- */
+
+/* DEFAULT layout for all pages (Dinner, Dessert, Contact) */
+body {
+    background-color: #F5EFE6; /* soft cream */
+    font-family: 'Times New Roman', Times, serif;
+    display: block; /* no grid layout here */
+}
+
+/* HOMEPAGE layout ONLY */
+body.homepage {
+    display: grid;
+    grid-template-areas:
+        "header header"
+        "sidebar main"
+        "footer footer";
+    grid-template-columns: 200px 1fr;
+    grid-template-rows: auto 1fr auto;
+}
+
+/* Header styling */
+header {
+    grid-area: header;
+    background-color: #8C1C13; /* dark red */
+    color: #F5EFE6;             /* light text */
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    padding: 20px;
+    font-size: 2em;
+    border: none;
+}
+
+header .flag {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 80px;
+    height: auto;
+}
+
+/* Sidebar (homepage only) */
+.sidebar {
+    grid-area: sidebar;
+    background-color: #8C1C13; /* dark red */
+    padding: 20px;
+    border: none;
+}
+
+/* Hide sidebar on ALL pages except homepage */
+body:not(.homepage) .sidebar {
+    display: none;
+}
+
+.navbar a {
+    display: block;
+    text-decoration: none;
+    margin-bottom: 15px;
+    color: black;
+    font-weight: bold;
+}
+
+/* Main content (homepage only) */
+.main-content {
+    grid-area: main;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+    overflow-y: auto;
+}
+
+/* Box 1: Image display */
+.image-box {
+    border: 2px solid #8C1C13; /* match header/footer */
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #F1DCA7; /* soft golden/tan */
+    padding: 20px;
+}
+
+.image-box img {
+    max-height: 100%;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+/* Box 2: General content */
+.content-box {
+    border: 2px solid #8C1C13;
+    padding: 20px;
+    background-color: #F1DCA7; /* soft golden/tan */
+}
+
+/* Boxes 3 & 4: Dish descriptions */
+.dish-box {
+    border: 2px solid #8C1C13;
+    padding: 20px;
+    background-color: #D98C3C; /* warm orange */
+}
+
+.dish-box button {
+    margin-top: 10px;
+    padding: 10px 15px;
+    cursor: pointer;
+    background-color: #F5EFE6; /* light cream */
+    color: black;
+    border: none;
+    border-radius: 5px;
+}
+
+/* Footer styling */
+footer {
+    grid-column: 1 / 3;
+    background-color: #8C1C13; /* dark red */
+    color: #F5EFE6;             /* light text */
+    text-align: center;
+    padding: 15px 0;
+    font-size: 0.9em;
+    border: none;
+}
+
+/* ---- Other pages (Dinner, Dessert, Contact) ---- */
+
+/* Navigation bar for other pages */
+.sidebar_food {
+    background-color: #4B3B24; /* deep brown */
+    display: block;
+    width: fit-content;
+    border-radius: 15px;
+    padding: 10px 20px;
+    margin: 20px auto;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+/* Make the links inside sidebar_food horizontal */
+.sidebar_food .navbar {
+    display: flex;
+    gap: 20px;               /* space between links */
+    justify-content: center; /* center them */
+}
+
+.sidebar_food .navbar a {
+    color: #F5EFE6;          /* light cream text */
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px 10px;
+    display: inline-block;   /* horizontal */
+}
+
+.sidebar_food .navbar a:hover {
+    color: #FFD700; /* gold on hover */
+}
+
+.content-wrapper {
+    width: 80%;
+    margin: 20px auto;
+    line-height: 1.6;
+}
+
+.food-image {
+    display: block;
+    width: 60%;
+    max-width: 400px;
+    margin: 10px auto 20px auto;
+    border-radius: 10px;
+    border: 2px solid #8C1C13; /* subtle image border to match theme */
+}

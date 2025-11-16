@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>South African Cuisine</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="homepage">
+
+    <!-- Header -->
+    <header>
+        South African Cuisine
+        <img src="image/flag.jpg" alt="South African Flag" class="flag">
+    </header>
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <nav class="navbar">
+            <a href="index.html">Home</a>
+            <a href="Dinner.html">Dinner Recipes</a>
+            <a href="Dessert.html">Dessert Recipes</a>
+            <a href="Contact.html">Contact</a>
+        </nav>
+    </div>
+
+    <!-- Main content -->
+    <main class="main-content">
+
+        <!-- Box 1: Image display -->
+        <div class="image-box">
+            <img id="displayImage" src="" alt="Click a button to display an image">
+        </div>
+
+        <!-- Box 2: General content -->
+        <div class="content-box">
+            <p>South African cuisine is a vibrant celebration of flavors and cultures. Combining influences from indigenous African 
+            traditions, Cape Malay spices, Dutch, Indian, and British culinary styles, each dish tells a unique story. From smoky, 
+            perfectly grilled meats at a braai to sweet, comforting desserts like malva pudding and milk tart, the food is bold, rich, 
+            and full of character. Using fresh, local ingredients and a balance of sweet, savory, and spicy flavors, South African dishes 
+            are not only delicious but also a reflection of the country's diverse heritage and love for sharing meals with family and 
+            friends.</p>
+        </div>
+
+        <!-- Box 3: Famous Dinner -->
+        <div class="dish-box">
+            <h2>Most famous meal</h2>
+            <h3>🔥Braai🔥</h3>
+            <br>
+            <p>A braai is the South African version of a barbecue, but it's much more than just grilling food, it's a social tradition and 
+            a way for friends and family to gather. Meats such as boerewors (spicy sausage), steaks, lamb chops, and chicken are cooked 
+            over an open flame, often accompanied by sides like pap (maize porridge) and chakalaka (spicy vegetable relish). The emphasis 
+            is on community, flavor, and celebration, making a braai a central part of South African culture and cuisine.</p>
+            <button onclick="showImage('image/braai.jpg')">🍖Click me🍖</button>
+        </div>
+
+        <!-- Box 4: Famous Dessert -->
+        <div class="dish-box">
+            <h2>Most famous Dessert</h2>
+            <h3>🍦Malva Pudding🍦</h3>
+            <br>
+            <p>Malva Pudding is a classic South African dessert known for its rich, sweet, and spongy texture. Made with apricot jam and 
+            a creamy caramel sauce poured over it after baking, it is usually served warm with custard, cream, or ice cream. Loved for 
+            its comforting flavors, Malva Pudding is a staple in South African homes and restaurants alike, often enjoyed during special 
+            occasions and family gatherings.</p>
+            <button onclick="showImage('image/malva_pudding.jpg')">🍰Click me🍰</button>
+        </div>
+
+    </main>
+
+    <!-- JavaScript -->
+    <script>
+        function showImage(imagePath) {
+            document.getElementById('displayImage').src = imagePath;
+        }
+    </script>
+
+    <!-- Footer -->
+    <footer>
+        &copy; 2025 South African Cuisine. All rights reserved.
+    </footer>
+
+
+</body>
+</html>
